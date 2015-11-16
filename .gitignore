@@ -3,7 +3,6 @@
 composer.phar
 .DS_Store
 .idea
-.env
 .env.*.php
 .env.php
 php_errors.log
@@ -17,3 +16,5 @@ selenium.php
 
 # for netbeans
 nbproject
+config.bat
+node_modules
